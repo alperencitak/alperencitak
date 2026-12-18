@@ -24,6 +24,7 @@ I led the development of three production systems from scratch and ship features
     <td width="33%" valign="top">
       <h3>🌐 i18Manager</h3>
       In-house translation management platform. Teams manage translation keys and languages in one place and deliver them to Perapole's apps.
+      https://i18manager.com
     </td>
     <td width="33%" valign="top">
       <h3>📍 Peramap</h3>
