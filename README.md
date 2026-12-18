@@ -1,71 +1,82 @@
-<h1 align="center">Hi 👋, I'm Alperen Çıtak</h1>
-<h3 align="center">Full Stack Android Application Developer</h3><br>
-
-- 🌱 I’m currently learning **Flask Framework and Jetpack Compose**
-
-- 📝 I regularly write articles on [https://medium.com/@citakalperen](https://medium.com/@citakalperen)
-
-- 📫 How to reach me **citakalperen573@gmail.com**
-<br><br>
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/alperen-çıtak" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/alperenct_" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://x.com/alperenct_" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  />
-  </a>
-  <a href="https://medium.com/@citakalperen" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Medium&logo=medium&label=&color=12100E&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="medium logo"  />
-  </a>
-  <a href="citakalperen573@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-</div>
-
-<br>
-
-<div align="left">
-  <h5>Backend Development</h5>
-  <img src="https://skillicons.dev/icons?i=flask" height="30" alt="flask logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="30" alt="spring logo"  />
-  <img width="12" />
-  <h5>Frontend Development</h5>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="30" alt="android logo"  />
-  <img width="12" />
-  <h5>Programming Languages</h5>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="30" alt="kotlin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <h5>Database Management</h5>
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="30" alt="sqlite logo"  />
-</div>
-<br><br>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alperencitak&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=alperencitak&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-###
-
-###
-
-<br clear="both">
-
-![snake gif](https://github.com/alperencitak/alperencitak/blob/output/snake.svg)
-
-###
+<p align="center">
+  <img src="assets/header.svg" alt="Alperen Çıtak – Full Stack Developer" width="100%" />
+</p>
+ 
+<p align="center">
+  <a href="https://www.linkedin.com/in/alperen-çıtak"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@citakalperen"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="mailto:citakalperen573@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+ 
+<p align="center">
+  Full Stack Developer building backend systems and APIs with <b>Python</b>, and cross-platform mobile apps with <b>Flutter</b>.<br/>
+  Software Engineering student at <b>Karadeniz Technical University</b>.
+</p>
+ 
+<br/>
+ 
+## 🚀 What I've Built at Perapole
+ 
+I led the development of three production systems from scratch and ship features on the core Perapole platform.
+ 
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🌐 i18Manager</h3>
+      In-house translation management platform. Teams manage translation keys and languages in one place and deliver them to Perapole's apps.
+    </td>
+    <td width="33%" valign="top">
+      <h3>📍 Peramap</h3>
+      Backend for a location-based mobile app, with scalable data models and optimized endpoints for geolocation data.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🔌 Perapi</h3>
+      Core integration API for Perapole, with integration client models, unit test suites and structured logging.
+    </td>
+  </tr>
+</table>
+ 
+## 💼 Experience
+ 
+| Role | Company | Period |
+|---|---|---|
+| **Full Stack Developer** | Perapole | Oct 2025 – Present |
+| **Intern** (Big Data & Distributed ML) | Digital Brain Technologies | Summer 2024 |
+ 
+## 🛠 Tech Stack
+ 
+<table>
+  <tr>
+    <td width="170"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,fastapi,flask,java,spring&theme=dark" alt="Backend" /></td>
+  </tr>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio&theme=dark" alt="Mobile" /></td>
+  </tr>
+  <tr>
+    <td><b>Databases & DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,git,linux&theme=dark" alt="Databases and DevOps" /></td>
+  </tr>
+  <tr>
+    <td><b>Data & Infra</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
+      <img src="https://img.shields.io/badge/Apache_Flink-E6526F?style=for-the-badge&logo=apacheflink&logoColor=white" alt="Flink" />
+      <img src="https://img.shields.io/badge/Hadoop_HDFS-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" alt="Hadoop HDFS" />
+      <img src="https://img.shields.io/badge/Ray-028CF0?style=for-the-badge&logo=ray&logoColor=white" alt="Ray" />
+      <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
+    </td>
+  </tr>
+</table>
+ 
+## 🔭 Interests
+ 
+**AI & Machine Learning** · **IoT & Microcontrollers** · **Distributed Systems**
+ 
+<br/>
+ 
+<p align="center">
+  <i>Open to new opportunities — feel free to reach out.</i>
+</p>
+ 
