@@ -17,7 +17,7 @@
  
 ## 🚀 What I've Built at Perapole
  
-I led the development of three production systems from scratch and ship features on the core Perapole platform.
+I led the development of three production systems from scratch and ship features on the core Perapole platform. https://www.perapole.com/tr
  
 <table>
   <tr>
