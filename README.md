@@ -43,7 +43,7 @@ I led the development of three production systems from scratch and ship features
 | Role | Company | Period |
 |---|---|---|
 | **Full Stack Developer** | Perapole | Oct 2025 – Present |
-| **Intern** (Big Data & Distributed ML) | Digital Brain Technologies | Summer 2024 |
+| **Intern** (Big Data & Distributed ML) | Digital Brain Technologies | Summer 2025 |
  
 ## 🛠 Tech Stack
  
